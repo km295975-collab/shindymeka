@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shindy Meka | احجز ميعاد عند ميكانيكي عربيات في حدائق القبة</title>
+  <meta name="description" content="Shindy Meka ميكانيكي عربيات في حدائق القبة، القاهرة. صيانة وإصلاح كل الأعطال لكل الماركات. احجز ميعادك أونلاين.">
+  <link rel="icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Shindy Meka">
+      <img src="logo.jpg" alt="شعار Shindy Meka" width="56" height="56">
+      <span>Shindy Meka</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#services">الخدمات</a>
+      <a href="#cars">العربيات</a>
+      <a href="#steps">إزاي تحجز</a>
+      <a href="#contact">كلمنا</a>
+      <a href="#book" class="btn btn-small">احجز ميعاد</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="افتح القائمة" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <img class="hero-logo" src="logo.jpg" alt="" width="180" height="180">
+        <h1>عربيتك في إيد أمينة.</h1>
+        <p>صيانة وإصلاح لكل الأعطال، في كل التخصصات، ولكل ماركات العربيات. احجز ميعادك واحنا هنكون مستنيينك.</p>
+        <div class="status" id="status" aria-live="polite"><span class="dot"></span><span id="statusText">بنشوف مواعيد الشغل...</span></div>
+        <ul class="hero-points">
+          <li>كشف بالكمبيوتر قبل أي إصلاح</li>
+          <li>السعر بتعرفه قبل ما نبدأ الشغل</li>
+          <li>قطع أصلي أو تجاري، والاختيار ليك</li>
+        </ul>
+      </div>
+
+      <form class="booking" id="book" novalidate>
+        <h2>احجز ميعادك</h2>
+
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="error" data-for="name"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">رقم الموبايل</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01XXXXXXXXX" required>
+          <small class="error" data-for="phone"></small>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="brand">ماركة العربية</label>
+            <select id="brand" name="brand" required>
+              <option value="">اختار الماركة</option>
+              <option>تويوتا</option><option>هيونداي</option><option>كيا</option>
+              <option>نيسان</option><option>هوندا</option><option>مازدا</option>
+              <option>ميتسوبيشي</option><option>شيفروليه</option><option>فورد</option>
+              <option>مرسيدس</option><option>بي إم دبليو</option><option>أودي</option>
+              <option>فولكس فاجن</option><option>لكزس</option><option>جيب</option>
+              <option>رينو</option><option>بيجو</option><option>سوزوكي</option>
+              <option>شيري</option><option>MG</option><option>فيات</option>
+              <option>أخرى</option>
+            </select>
+            <small class="error" data-for="brand"></small>
+          </div>
+          <div class="field">
+            <label for="model">الموديل والسنة</label>
+            <input id="model" name="model" type="text" placeholder="مثال: لانسر 2015">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="service">العطل أو الخدمة</label>
+          <select id="service" name="service" required>
+            <option value="">اختار الخدمة</option>
+            <option>صيانة دورية وتغيير زيت</option>
+            <option>كشف أعطال بالكمبيوتر</option>
+            <option>موتور</option>
+            <option>فتيس (أوتوماتيك / عادي)</option>
+            <option>فرامل</option>
+            <option>مساعدين ودريكسيون</option>
+            <option>كهرباء العربية</option>
+            <option>تكييف وتبريد</option>
+            <option>بطارية وشحن</option>
+            <option>كاوتش وترصيص وميزان</option>
+            <option>شكمان</option>
+            <option>سمكرة ودوكو</option>
+            <option>عطل تاني / مش عارف العطل</option>
+          </select>
+          <small class="error" data-for="service"></small>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="date">اليوم</label>
+            <input id="date" name="date" type="date" required>
+            <small class="error" data-for="date"></small>
+          </div>
+          <div class="field">
+            <label for="time">الساعة</label>
+            <select id="time" name="time" required>
+              <option value="">اختار الساعة</option>
+            </select>
+            <small class="error" data-for="time"></small>
+          </div>
+        </div>
+        <p class="hint">الشغل كل يوم من 11 الصبح لـ 10 بالليل، ما عدا الأحد إجازة.</p>
+
+        <div class="field">
+          <label for="notes">احكيلنا العطل (اختياري)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="مثال: في صوت من الفرامل، أو لمبة الموتور منورة"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-block">تأكيد الحجز</button>
+        <p class="form-note">هنكلمك على الموبايل نأكد الميعاد.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">أي عطل في عربيتك هتلاقيه عندنا</h2>
+      <p class="section-sub">اختار التخصص، ولو مش عارف العطل إيه احجز كشف بالكمبيوتر ونعرفه إحنا.</p>
+      <div class="services">
+        <article><h3>الموتور</h3><p>إصلاح وصيانة الموتور، السيور، الجوانات، وتسريب الزيت.</p></article>
+        <article><h3>الفتيس</h3><p>أوتوماتيك وعادي، تغيير زيت الفتيس وإصلاح الأعطال.</p></article>
+        <article><h3>الفرامل</h3><p>فحمات، طنابير وأقراص، زيت فرامل، ونظام ABS.</p></article>
+        <article><h3>المساعدين والدريكسيون</h3><p>مساعدين، مقصات، جلب، وظبط الاستقامة.</p></article>
+        <article><h3>كهرباء العربية</h3><p>دينامو، مارش، حساسات، وأعطال الأسلاك والإنارة.</p></article>
+        <article><h3>التكييف والتبريد</h3><p>تعبئة فريون، كمبروسر، رادياتير، ومراوح التبريد.</p></article>
+        <article><h3>الكشف بالكمبيوتر</h3><p>قراءة الأكواد ومعرفة سبب أي لمبة منورة بدقة.</p></article>
+        <article><h3>الصيانة الدورية</h3><p>زيت، فلاتر، بوجيهات، وفحص شامل قبل السفر.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="cars">
+    <div class="container">
+      <h2 class="section-title">بنصلح كل الماركات</h2>
+      <p class="section-sub">يابانية، كورية، أمريكاني، أوروبي وصيني. بنزين وسولار وهايبرد.</p>
+      <ul class="brands">
+        <li>تويوتا</li><li>هيونداي</li><li>كيا</li><li>نيسان</li><li>هوندا</li>
+        <li>مازدا</li><li>ميتسوبيشي</li><li>شيفروليه</li><li>فورد</li><li>مرسيدس</li>
+        <li>بي إم دبليو</li><li>أودي</li><li>فولكس فاجن</li><li>لكزس</li><li>جيب</li>
+        <li>رينو</li><li>بيجو</li><li>سوزوكي</li><li>MG</li><li>شيري</li><li>فيات</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="container">
+      <h2 class="section-title">إزاي تحجز</h2>
+      <ol class="steps">
+        <li><h3>املا الفورم</h3><p>اختار الخدمة واليوم والساعة اللي تناسبك.</p></li>
+        <li><h3>بنكلمك</h3><p>بنتصل بيك نأكد الميعاد ونسألك عن العطل لو محتاجين.</p></li>
+        <li><h3>تيجي بعربيتك</h3><p>بنكشف عليها ونقولك السعر قبل ما نبدأ أي إصلاح.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">كلمنا أو تعالى زورنا</h2>
+        <p class="section-sub">اتصل بينا أو ابعتلنا على واتساب في أي استفسار عن عطل عربيتك.</p>
+        <ul class="contact-list">
+          <li><strong>العنوان:</strong> القاهرة، 4 شارع ترعة الجبل، حدائق القبة</li>
+          <li><strong>الموبايل:</strong> <a href="tel:+201022664020" dir="ltr">01022664020</a></li>
+          <li><strong>واتساب:</strong> <a href="https://wa.me/201022664020" target="_blank" rel="noopener">ابعتلنا على واتساب</a></li>
+          <li><a class="btn btn-small" href="https://www.google.com/maps/search/?api=1&query=4+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AA%D8%B1%D8%B9%D8%A9+%D8%A7%D9%84%D8%AC%D8%A8%D9%84+%D8%AD%D8%AF%D8%A7%D8%A6%D9%82+%D8%A7%D9%84%D9%82%D8%A8%D8%A9+%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">افتح الموقع على الخريطة</a></li>
+        </ul>
+      </div>
+      <div class="hours">
+        <h3>مواعيد الشغل</h3>
+        <dl>
+          <dt>من السبت للجمعة</dt><dd>11:00 ص – 10:00 م</dd>
+          <dt>الأحد</dt><dd>إجازة</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span class="brand brand-footer"><img src="logo.jpg" alt="" width="40" height="40"> Shindy Meka</span>
+    <small>© <span id="year"></span> Shindy Meka. كل الحقوق محفوظة.</small>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-box">
+    <h2 id="modalTitle">حجزك وصلنا</h2>
+    <p id="modalText"></p>
+    <button class="btn" id="modalClose">تمام</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
